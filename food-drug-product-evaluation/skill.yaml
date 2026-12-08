@@ -1,0 +1,5 @@
+name: food_drug_product_evaluation
+title: Food and Drug Product Evaluation
+description: Evaluate any food, supplement or drug product for a consumer with regulator checks, evidence ranking, must-pass gates and a 100 point scorecard, and use it whenever the user asks whether a food or medicine is genuine, safe, effective or worth buying.
+category: Health and fitness
+include_in_prompt: true
