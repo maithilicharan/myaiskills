@@ -2,7 +2,7 @@
 
 A consumer evaluation skill for any food, supplement or drug product. It checks licences and approvals, ranks evidence from independent lab tests down to seller claims, applies four must-pass gates, scores the product out of 100, and names the exact document or test that would change the verdict.
 
-Version 1, 8 December 2026. Worked example included: a bilona ghee brand scored 23/100 on pre-purchase evidence because it published no FSSAI licence number, lab report, batch dates or A2 proof.
+Version 1.1, 8 December 2026. Worked example included: a fictional mustard-oil brand scored 58/100 with a failed batch-evidence gate, rising to 76/100 when the seller supplies an accredited batch lab report — showing how documents, not persuasion, move the verdict. The skill is fully generic; real evaluations stay in the consumer's own purchase records.
 
 ## How it works
 
@@ -23,7 +23,7 @@ Then a 100-point scorecard: safety and regulatory evidence 25, purity and authen
 - `references/food-parameters.md` — category checks and lab parameters for foods
 - `references/drug-evidence.md` — evidence hierarchy for medicines and supplements
 - `references/jurisdictions.md` — regulator and reporting routes for India, the UK, the US and the EU
-- `references/worked-example-trustyfarm-ghee.md` — the ghee evaluation that produced this skill
+- `references/worked-example.md` — a fictional calibration case ("Brand M" mustard oil, 58/100 gate-fail then 76/100 with documents) showing how gates and bands behave. No real product or business appears in this skill; real evaluations stay in the consumer's own purchase records
 - `scripts/score_product.py` — scores a product from a JSON input and returns the total, gate result and band
 
 ## Install
